@@ -1,0 +1,11 @@
+# Proje kuralları
+- Docker veya başka container teknolojisi kesinlikle kullanılmaz.
+- EC2 üzerinde kurulumlar `yum` ile yapılır (MySQL zorunlu).
+- İki ayrı AWS Linux instance: EC2-1 (MongoDB), EC2-2 (MySQL).
+- Bağlantı: tarayıcıdan EC2 Instance Connect.
+- Yerel ortam: macOS, IDE: IntelliJ IDEA.
+- Referans: proje tanımı ve W10–W13 notları; dışına çıkmak gerekirse önce sorulur.
+- Hive veritabanı adı `big25`; veriler JSON formatında saklanır.
+- Şifre ve anahtarlar git'e eklenmez.
+- Her adım doğrulanmadan sonrakine geçilmez.
+- Her çalışma sonunda HANDOFF.md güncellenir ve commit atılır.
