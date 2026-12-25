@@ -1,21 +1,3 @@
-# Güncel teslim notu
-
-Ana ETL, 6.7 tekrar aktarım testi, 6.8 flow export ve üç HiveQL analizi tamamlandı. Önceki doğrulamada kayıt sayıları 14 / 4 / 176 idi. SALES 72 alışveriş kaydıyla, KING 31942.40 toplam harcamayla ilk sıradaydı.
-
-## Güncel teslim kontrol listesi
-
-- [x] Kaynak CSV dosyaları mevcut.
-- [x] NiFi flow tanımı nifi/NiFi_Flow.json içinde.
-- [x] Hive tablo ve analiz SQL dosyaları hazır.
-- [x] Tekrar aktarım ve Hive sayımları doğrulandı.
-- [x] Canlı demo rehberi Sunum_Dosyasi.pdf içinde.
-- [x] NiFi görüntüsü docs/screenshots/ altında.
-- [ ] Ders öncesi canlı demo kontrolü.
-- [ ] Teslim edilecek dosyaların son kontrolü.
-- [ ] Teslim sonrası bulut kaynaklarının kullanım kontrolü.
-
-Demo terminal ve NiFi arayüzü üzerinden yapılacak. Ek ekran görüntüleri bu demo planında zorunlu değil.
-
 ## Proje rehberi
 
 # SWE 307 – Project 5
